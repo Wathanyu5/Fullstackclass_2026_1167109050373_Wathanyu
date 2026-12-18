@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ติดต่อ</title>
+    <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="resume.js"></script>
+    <script src="contact.js"></script>
+</head>
+<body>
+    <header>
+        <nav>
+            <a class="brand" href="profile.html">วทัญญู เสริมสุขวัฒนกุล</a>
+            <a class="link" href="profile.html">ประวัติส่วนตัว</a>
+            <a class="link active" href="contact.html">ติดต่อ</a>
+            <button id="themeBtn" type="button">โหมดมืด</button>
+        </nav>
+    </header>
+
+    <main>
+        <h1>ติดต่อฉัน</h1>
+        <p class="muted">กรอกข้อมูลให้ครบทุกช่อง แล้วกดส่งข้อความ</p>
+
+        <form id="contactForm" class="form-card" novalidate>
+            <div class="field" id="field-name">
+                <label for="name">ชื่อ-นามสกุล</label>
+                <input type="text" id="name" placeholder="กรอกชื่อของคุณ">
+                <p class="error-msg" id="error-name"></p>
+            </div>
+
+            <div class="field" id="field-email">
+                <label for="email">อีเมล</label>
+                <input type="email" id="email" placeholder="example@email.com">
+                <p class="error-msg" id="error-email"></p>
+            </div>
+
+            <div class="field" id="field-subject">
+                <label for="subject">หัวข้อ</label>
+                <select id="subject">
+                    <option value="">เลือกหัวข้อ</option>
+                    <option value="job">ร่วมงาน</option>
+                    <option value="project">สอบถามโปรเจกต์</option>
+                    <option value="other">อื่น ๆ</option>
+                </select>
+                <p class="error-msg" id="error-subject"></p>
+            </div>
+
+            <div class="field" id="field-message">
+                <label for="message">ข้อความ</label>
+                <textarea id="message" placeholder="พิมพ์ข้อความของคุณ"></textarea>
+                <p class="error-msg" id="error-message"></p>
+            </div>
+
+            <button type="submit" class="btn">ส่งข้อความ</button>
+        </form>
+    </main>
+
+    <footer>วทัญญู เสริมสุขวัฒนกุล</footer>
+</body>
+</html>
